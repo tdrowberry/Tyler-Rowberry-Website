@@ -10,9 +10,9 @@ export const Route = createFileRoute("/projects")({
   head: () => ({
     meta: [
       { title: "Projects — Tyler Rowberry" },
-      { name: "description", content: "Projects Tyler Rowberry has built, including Mahery and Barnyard Dice, embedded and playable." },
+      { name: "description", content: "Projects Tyler Rowberry has built, including Boomerang Bro, Boomerang Buddies, Block Block, Mahery, and Barnyard Dice, embedded and playable." },
       { property: "og:title", content: "Projects — Tyler Rowberry" },
-      { property: "og:description", content: "A couple of things Tyler has built at the intersection of strategy, technology, and AI." },
+      { property: "og:description", content: "Games Tyler has built at the intersection of strategy, technology, and AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -86,7 +86,7 @@ function ProjectsPage() {
     <main className="mx-auto max-w-6xl px-5 sm:px-8">
       <PageBackground image={projectsBg}>
       <PageIntro eyebrow="Projects" title={<>Built to learn<br /><span className="font-body font-normal italic text-muted-foreground">by shipping.</span></>}>
-        I&apos;m currently taking AI Ops, and I&apos;ll be doing AI Labs while at Kellogg—I&apos;m excited to merge strategy with technology and AI in a professional role. A couple of things I&apos;ve built along the way, below.
+        I&apos;m currently taking AI Ops, and I&apos;ll be doing AI Labs while at Kellogg—I&apos;m excited to merge strategy with technology and AI in a professional role. A few things I&apos;ve built along the way, below.
       </PageIntro>
 
       <section className="border-b border-border py-10 sm:py-12">
@@ -94,6 +94,30 @@ function ProjectsPage() {
           See what&apos;s new on LinkedIn <ArrowUpRight className="size-4" />
         </a>
       </section>
+
+      <GameEmbed
+        eyebrow="Mobile action game"
+        title="Boomerang Bro"
+        description="A fast fruit-and-veggie boomerang battle built for one phone. Play offline against up to seven bots, or online in rooms of two to eight players."
+        note="Best on a phone, but it runs in any browser and keyboard controls work too. It's hosted on a free server that naps when idle, so the first load after a quiet stretch can take about a minute to wake up."
+        url="https://boomerang-bro.onrender.com/"
+      />
+
+      <GameEmbed
+        eyebrow="3D party game"
+        title="Boomerang Buddies"
+        description="The big-screen version: a 3D party brawler for two to eight players. One screen shows the arena, and everyone's phone is a controller."
+        note="Open it on a TV or computer, then have everyone scan the code with their phone. No app to install, and computer players can fill in. It also runs on a free server, so the first load can take about a minute."
+        url="https://boomerang-buddies.onrender.com/"
+      />
+
+      <GameEmbed
+        eyebrow="Puzzle game"
+        title="Block Block"
+        description="A 100-level rolling-block puzzle about a block looking for his triangle son, with size-changing pads, bridges, and teleports along the way."
+        note="Single-player, runs right in the frame below—no download."
+        url="https://tdrowberry.github.io/block-block/"
+      />
 
       <GameEmbed
         eyebrow="Turn-based RPG"
